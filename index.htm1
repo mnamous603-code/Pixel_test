@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pixel Test Page</title>
+
+  <!-- كود البيكسل -->
+  <script>
+    !function(t,e,n,s,u,a){
+      t._fbq=t._fbq||[];
+      if(!t._fbq.loaded){
+        u=t._fbq;
+        u.push=function(){
+          u.callMethod?u.callMethod.apply(u,arguments):u.queue.push(arguments)
+        };
+        u.loaded=!0;
+        u.version='2.0';
+        u.queue=[];
+        a=e.createElement(n);
+        a.async=!0;
+        a.src=s;
+        s=e.getElementsByTagName(n)[0];
+        s.parentNode.insertBefore(a,s)
+      }
+    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+  </script>
+
+</head>
+<body>
+  <h1>صفحة اختبار البيكسل</h1>
+  <p>إذا تم تثبيت البيكسل بنجاح، ستظهر البيانات في لوحة التحكم الخاصة بك.</p>
+</body>
+</html>
